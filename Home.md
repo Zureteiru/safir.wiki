@@ -1,8 +1,5 @@
 **Safir** is a Japanese pop-up dictionary for visual novels on the Nintendo Switch. It is a Tesla overlay: press **ZL+ZR** in a game, and it reads the Japanese text on screen and lets you look up every word in JMdict. Everything runs on the console itself, with no PC, phone or internet connection.
 
-> [!IMPORTANT]
-> **Safir does nothing until you press ZL+ZR inside a game.** Opening it from the overlay menu only loads it. Go back to your game, then press **ZL+ZR** to scan the screen.
-
 ## Pages
 
 - [[Installation]]: requirements, overlay memory, and how to put Safir on the SD card.

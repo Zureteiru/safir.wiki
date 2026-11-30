@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> Safir scans only when you press **ZL+ZR inside a game**. Opening it from the overlay menu only loads it.
-
 ## Opening Safir
 
 | Input | What it does |

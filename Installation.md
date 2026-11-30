@@ -2,9 +2,7 @@
 
 - A Switch running **Atmosphère** custom firmware. It was tested on firmware 21.0.0.
 - **[nx-ovlloader](https://github.com/WerWolv/nx-ovlloader)** with a Tesla menu, or **[Ultrahand Overlay](https://github.com/ppkantorski/Ultrahand-Overlay)**.
-- **Overlay memory (nx-ovlloader heap):**
-  - **4 MB:** works. Since v0.2 the Normal model needs about 0.7 MB instead of 1.2 MB, so `auto` can pick it at 4 MB when the popup leaves room; otherwise it uses Small.
-  - **6 MB (recommended):** Normal and the widest popup always fit. You can set this in Ultrahand.
+- **Overlay memory:** the default 4 MB nx-ovlloader heap. `ocr_model=auto` uses the Normal model when the popup leaves room for it, otherwise Small.
 - About 30 MB free on the SD card, mostly for the 25 MB dictionary.
 
 ## Install
