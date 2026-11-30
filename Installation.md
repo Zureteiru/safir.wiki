@@ -7,7 +7,7 @@
 
 ## Install
 
-1. Download `safir-v0.3-sd.zip` from the [Releases](https://github.com/Zureteiru/safir/releases) page.
+1. Download `safir-v0.31-sd.zip` from the [Releases](https://github.com/Zureteiru/safir/releases) page.
 2. Unzip it onto the **root of your SD card**, so these files land in place:
    ```
    config/safir/config.ini

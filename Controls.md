@@ -5,6 +5,8 @@
 | **ZL+ZR** (in a game) | Open Safir and scan the screen. The combo can be changed (`scan_combo` in [[Settings]]). |
 | **Two fingers on the touch screen** (in a game) | Same as ZL+ZR, for games that use ZL+ZR themselves. Handheld only. Turn it off in Settings or with `touch_scan=0`. The game sees the touch too. |
 
+The first time Safir opens, a 4-page tutorial shows these controls. **A**, **D-pad →** or a tap goes to the next page, **D-pad ←** goes back, and **B** skips it. To see it again, delete `sdmc:/config/safir/tutorial_done`.
+
 ## Reading
 
 | Input | What it does |

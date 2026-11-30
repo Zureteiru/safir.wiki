@@ -12,6 +12,6 @@
 
 ## Status
 
-v0.3, early and rough. It works well on many visual novels, but it misreads or misses text in some games. Read [[Known Issues]] before you install it.
+v0.31, early and rough. It works well on many visual novels, but it misreads or misses text in some games. Read [[Known Issues]] before you install it.
 
 Nearly all of Safir's code, scripts and documentation were written by **Claude** (Anthropic's AI model, through Claude Code), directed and tested on real hardware by a human. It has been tested on one console and checked with automated tests, but it hasn't had a thorough human code review. Use it at your own risk.
