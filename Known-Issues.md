@@ -9,4 +9,4 @@ These are real, current problems. Please report others in [Issues](https://githu
 - **Memory is tight at 4 MB.** Very wide popups combined with the Normal model can run out of memory. Safir reports it instead of crashing, and lowering `popup_width` helps.
 - **English meanings only** (JMdict). No pitch accent and no custom dictionaries yet. The Jiten frequency list only sorts the results; ranks aren't shown.
 - **Tested on one console and a handful of games.** Expect rough edges on other setups.
-- **No furigana handling.** Ruby text above a line can be read as noise or skipped.
+- **Furigana is dropped, not read.** Since v0.3, ruby text over kanji is removed; it is not used for readings, and some may still be read as noise.
