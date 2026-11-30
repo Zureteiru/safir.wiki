@@ -1,0 +1,7 @@
+1. **Screenshot.** You press ZL+ZR. Safir takes a screenshot of the game with the system's own screenshot service, without drawing anything over it first.
+2. **Find the lines.** A small trained text spotter (vita-vn-ocr's textspot8) finds the text lines: first at half resolution over the whole screen, then again inside each text block at full resolution so small text stays sharp. The older hand-tuned line finder takes over if the spotter finds nothing.
+3. **Read the lines.** It reads each line with a small Japanese OCR network (VOCR6.2, int8) on the console's CPU. A whole scan takes about 0.7–1.5 seconds. The network's output layer, about half of the model, is read from the SD card during the scan instead of being kept in memory.
+4. **Split into words.** It splits the text into dictionary words: longest match first, with deinflection, so 食べさせられた finds 食べる. Deinflection uses Yomitan's rules, so the popup shows the same steps as Yomitan and Hoshi Reader (`causative › potential or passive › -た`).
+5. **Look up.** It shows a popup next to the word you pick, with readings and English meanings from JMdict. When a word has several matches, the more common one comes first, using the Jiten frequency list (行った: 行く before 行う).
+
+Safir is inspired by [Rubi for Vita](https://github.com/bee-san/Rubi_for_vita), [meikipop](https://github.com/rtr46/meikipop) and [hoshidicts](https://github.com/Manhhao/hoshidicts). Its OCR models and recognizer come from [vita-vn-ocr](https://github.com/bee-san/vita-vn-ocr).
